@@ -731,3 +731,20 @@ body:not(.original) .school-landing .scl-contact-copy>p:not(.eyebrow){font:400 1
 
 /* Membership rules: distinct from promotional renewal consent. */
 .scl-rules-consent{display:flex;align-items:flex-start;gap:10px;margin:18px 0;font-size:14px;line-height:1.5}.scl-rules-consent input{flex:0 0 auto;width:18px;height:18px;margin:2px 0 0;accent-color:#0d3b36}.scl-rules-consent a{text-decoration:underline;text-underline-offset:3px}
+
+/* Admissions-closed notice. Both enrollment buttons use the same native dialog. */
+dialog.school-closed{width:min(730px,calc(100% - 32px));max-width:730px;max-height:calc(100svh - 32px);margin:auto;padding:32px 42px 30px;border:1px solid #e6dfce;border-radius:22px;background:#faf8f1;color:#103f37;overflow-y:auto;overscroll-behavior:contain;box-shadow:0 24px 90px #0006;font-family:Inter,Arial,sans-serif}
+dialog.school-closed::backdrop{background:#031c17bd;backdrop-filter:blur(5px)}
+.school-closed-content{text-align:center}
+.school-closed-logo{display:block;width:min(330px,74%);height:auto;margin:0 auto 28px}
+.school-closed .school-closed-close{position:absolute;inset:18px 18px auto auto;display:grid;place-items:center;width:42px;height:42px;border:1.5px solid #b18a37;border-radius:50%;font-size:31px;line-height:1;background:transparent;color:#aa7e26;padding:0}
+.school-closed-close:hover{background:#eee5d2;color:#103f37}
+.school-closed h2{margin:0;font:750 clamp(27px,3vw,39px)/1.2 Inter,Arial,sans-serif;letter-spacing:-.035em;color:#103f37}
+.school-closed-rule{height:2px;width:132px;background:#b58a2b;margin:27px auto 23px}
+.school-closed #school-closed-description{margin:0 auto 30px;max-width:600px;font-size:20px;line-height:1.65;letter-spacing:-.025em;color:#163f37}
+.school-closed-whatsapp{display:flex;align-items:center;justify-content:center;gap:15px;min-height:66px;padding:17px 20px;border-radius:12px;background:#103f37;color:#fff;font-size:21px;font-weight:650;line-height:1.35;box-shadow:0 1px 2px #0001}
+.school-closed-whatsapp svg{width:31px;height:31px;flex:none}
+.school-closed-whatsapp:hover{background:#195448;color:#fff}
+.school-closed .school-closed-motto{margin:29px 0 0;color:#a87d24;font-size:15px;font-weight:500;line-height:1.5;letter-spacing:.23em}
+.school-closed a:focus-visible,.school-closed button:focus-visible{outline:3px solid #a87d24;outline-offset:4px}
+@media(max-width:600px){dialog.school-closed{width:calc(100% - 24px);max-height:calc(100svh - 24px);padding:37px 22px 26px;border-radius:18px}.school-closed-logo{width:min(290px,88%);margin-bottom:25px}.school-closed .school-closed-close{inset:10px 10px auto auto;width:36px;height:36px;font-size:27px}.school-closed h2{font-size:28px}.school-closed-rule{width:100px;margin:23px auto 20px}.school-closed #school-closed-description{font-size:17px;line-height:1.6;margin-bottom:25px}.school-closed-whatsapp{gap:11px;padding:15px 13px;font-size:17px;min-height:62px}.school-closed-whatsapp svg{width:27px;height:27px}.school-closed .school-closed-motto{font-size:12px;letter-spacing:.17em;margin-top:24px}}
