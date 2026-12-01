@@ -16,11 +16,11 @@
     },
     {
       "path": "static/landing/styles.css",
-      "sha256": "add19bb0c524b75f8356dac220be7c16b4c7323178deedafbebcde157263a11b"
+      "sha256": "472b732648eba62d6153fab7eaa52e9e418c8792ad9b23e465be6cd036be5412"
     },
     {
       "path": "templates/school/landing.html",
-      "sha256": "9ec5cdc158cd39fa97c2c50f4ccbc59c87ee7db1ab926483aeeb03bd672b64b1"
+      "sha256": "e2f4f4416dcffd5799f9e0e62bbaf40d4316f01ea489fef42a80a271d6843426"
     }
   ]
 }
